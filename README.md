@@ -4,7 +4,9 @@ A Luminous camera island for Android powered by real-time AGSL edge-glow shaders
 
 ## Demo
 
-https://github.com/M4yankkkk/isle/releases/download/v1.0.0/isle-demo.mp4
+![Isle Luminous Demo](assets/demo.gif)
+
+[Watch full 1080p MP4](https://github.com/M4yankkkk/isle/releases/download/v1.0.0/isle-demo.mp4)
 
 ## Features
 

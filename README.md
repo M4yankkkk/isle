@@ -2,6 +2,10 @@
 
 A Luminous camera island for Android powered by real-time AGSL edge-glow shaders—with zero Accessibility Service, zero ads, and 100% on-device execution.
 
+## Demo
+
+https://github.com/M4yankkkk/isle/releases/download/v1.0.0/isle-demo.mp4
+
 ## Features
 
 - **Luminous Gradients (Android 13+ AGSL + Canvas Fallback):** Smooth, animated bottom-edge light and subtle top grazing reflections rendered at 60fps with an adjustable speed slider (`1x`–`8x`).
